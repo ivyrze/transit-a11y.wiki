@@ -10,6 +10,7 @@ Variable name | Required by web server | Required by database seeder | Descripti
 `MAPBOX_PUBLIC_ACCESS_TOKEN` | ✅ | ❌ | Publicly scoped [Mapbox access token](https://account.mapbox.com/access-tokens/) for style embeds
 `MAPBOX_ACCESS_TOKEN` | ❌ | ✅ | Privately scoped [Mapbox access token](https://account.mapbox.com/access-tokens/) with `tilesets:write` permission
 `MAPBOX_USERNAME` | ❌ | ✅ | Mapbox user account hosting the tilesets
+`SANITY_STUDIO_API_PROJECT_ID` | ❌ | ✅ | [Sanity Studio](https://sanity.io/manage) project identifier
 
 # Agency-specific variables
 
