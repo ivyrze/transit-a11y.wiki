@@ -1,7 +1,7 @@
 # Available flags
 
 ```
-node seeder/seeder.json [FLAGS]
+node seeder/seeder.js [FLAGS]
 ```
 
 - `--export-local`: Exports the GeoJSON-LD to the project root in lieu of uploading
