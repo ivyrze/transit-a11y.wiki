@@ -14,3 +14,5 @@ Layer name | Description | Implementation
 `stops-label` | Labelled icon that shows when zoomed in | Can utilize the `wheelchair_boarding` attribute to show an appropriate icon
 `stops-label-warning` | Used to show a third icon based on real-time outages | Initially needs a filter applied to show none of the features
 `stops-icon` | Dot to represent each stop when zoomed out | Usage is optional
+
+The seeder will provide the `transit-a11y-stops` and `transit-a11y-routes` datasets to be used in your styles.
