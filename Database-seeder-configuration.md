@@ -24,6 +24,7 @@ Key | Type | Description
 `path` | `string?` | Path to GTFS zip file, relative to project root
 `url` | `string?` | URL where GTFS zip file can be downloaded
 `vehicle` | `number` | [GTFS vehicle type](https://developers.google.com/transit/gtfs/reference#routestxt) to filter by
+`stations` | `boolean` | Whether or not the dataset uses stations instead of stops
 `transformations` | `Array<Transformation>?` | Transformations to be applied to this agency's dataset
 
 **Transformation object**
