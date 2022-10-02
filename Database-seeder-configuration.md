@@ -20,7 +20,7 @@ Key | Type | Description
 **Agency object**
 Key | Type | Description
 -|-|-
-`id` | `string` | Agency ID as specified in GTFS, must be unique
+`id` | `string` | Must be unique. For multi-agency sets, agency ID must match GTFS
 `path` | `string?` | Path to GTFS zip file, relative to project root
 `url` | `string?` | URL where GTFS zip file can be downloaded
 `vehicle` | `number` | [GTFS vehicle type](https://developers.google.com/transit/gtfs/reference#routestxt) to filter by
