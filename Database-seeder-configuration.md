@@ -15,6 +15,7 @@ You may also wish to reference `seeder/config.example.json`
 
 Key | Type | Description
 -|-|-
+`default` | `string` | ID of the agency to be shown by default
 `agencies` | `Array<Agency>` | Agencies to be imported by the seeder
 
 **Agency object**
