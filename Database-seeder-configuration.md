@@ -4,8 +4,7 @@
 node seeder/seeder.js [FLAGS]
 ```
 
-- `--export-local`: Exports the GeoJSON-LD to the project root in lieu of uploading
-- `--skip-geojson`: Skips the export and Mapbox upload step
+- `--skip-geojson`: Skips updating and uploading the map tiles
 
 # Configuration file
 
