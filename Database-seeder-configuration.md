@@ -31,5 +31,5 @@ Key | Type | Description
 Key | Type | Description
 -|-|-
 `source` | `string` | GTFS table and column to be transformed, separated by a period
-`type` | `string` | Transformation type – available options are `remove\|parenthesis`
-`target` | `string?` | Used by `remove`, specifies the substring to be removed
+`type` | `string` | Transformation type – available options are `override\|coalesce\|remove\|prettify\|recapitalize\|parenthesis`
+`target` | `string?` | For `override\|coalesce`, specifies the resultant; for `remove`, specifies the substring to be removed
