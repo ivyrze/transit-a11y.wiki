@@ -1,10 +1,8 @@
 # Available flags
 
 ```
-node seeder/seeder.js [FLAGS]
+node seeder/seeder.js
 ```
-
-- `--skip-geojson`: Skips updating and uploading the map tiles
 
 # Configuration file
 
