@@ -6,9 +6,9 @@ The server will also periodically poll agency service alert APIs and cache the r
 
 # Database seeder
 
-We use a persistent Redis database for nearly all of our data storage. The RediSearch extension must also be installed for indexing.
+We use a MongoDB database for all of our data storage. This project requires your MongoDB to be a cluster set and have Atlas Search indexing applied to your database.
 
-The database seeder will ingest GTFS feeds and upload the relevant, converted datasets to Redis. It will also apply data transformations; for example, removing "MAX station" from the end of every TriMet station name. For individual, one-off adjustments, read about the CMS below.
+The database seeder will ingest GTFS feeds and upload the relevant, converted datasets to MongoDB. It will also apply data transformations; for example, removing "MAX station" from the end of every TriMet station name. For individual, one-off adjustments, read about the CMS below.
 
 # Content management system
 
