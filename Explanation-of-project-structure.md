@@ -1,8 +1,10 @@
 # Web server
 
-The webpage front-end is served by Express. It also acts as a tileset server; serving map vector files for dynamically overlaid visual elements (e.g. route shapes) on the Mapbox map.
+The API backend is handled by Express. It also acts as a tileset server; serving map vector files for dynamically overlaid visual elements (e.g. route shapes) on the Mapbox map.
 
 The server will also periodically poll agency service alert APIs and cache the relevant results in the database.
+
+The webpage front-end is rendered with React and while in development mode, is served with Webpack. These two servers are effectively combined together with the tooling provided.
 
 # Database seeder
 
