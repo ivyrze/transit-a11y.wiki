@@ -1,7 +1,7 @@
 # Available flags
 
 ```
-node seeder/seeder.js
+npm run start --prefix seeder
 ```
 
 # Configuration file
@@ -19,7 +19,7 @@ Key | Type | Description
 Key | Type | Description
 -|-|-
 `id` | `string` | Must be unique. For multi-agency sets, agency ID must match GTFS
-`path` | `string?` | Path to GTFS zip file, relative to project root
+`path` | `string?` | Path to GTFS zip file, relative to submodule root
 `url` | `string?` | URL where GTFS zip file can be downloaded
 `vehicle` | `string` | [GTFS vehicle type](https://developers.google.com/transit/gtfs/reference#routestxt) to filter by – available options are `streetcar\|light-rail\|tram\|subway\|metro\|rail\|bus\|ferry\|cable-tram\|aerial-lift\|funicular\|trolleybus\|monorail`
 `stations` | `boolean` | Whether or not the dataset uses stations instead of stops
