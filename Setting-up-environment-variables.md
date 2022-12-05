@@ -9,6 +9,7 @@ Variable name | Required by web server | Required by front-end client | Required
 `REACT_APP_MAPBOX_LIGHT_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox light mode style URL formatted as `mapbox://styles/user/.../`
 `REACT_APP_MAPBOX_DARK_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox dark mode style URL formatted as `mapbox://styles/user/.../`
 `RECAT_APP_MAPBOX_PUBLIC_ACCESS_TOKEN` | ❌ | ✅ | ❌ | Publicly scoped [Mapbox access token](https://account.mapbox.com/access-tokens/) for style embeds
+`FAST_REFRESH` | ❌ | ✅ | ❌ | On development machines, this must always be set to `false`, due to bugs with React module interoperability
 
 # Agency-specific variables
 
