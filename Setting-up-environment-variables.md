@@ -5,6 +5,9 @@ In order to get up and running, you'll need to set up your environment variables
 Variable name | Required by web server | Required by front-end client | Required by database seeder | Description
 --- | --- | --- | --- | ---
 `MONGO_URL` | ✅ | ❌ | ✅ | Connection string for [MongoDB](https://www.mongodb.com/docs/manual/reference/connection-string/)
+`AWS_BUCKET_NAME` | ✅ | ❌ | ❌ | Bucket name for Amazon Web Services S3
+`AWS_ACCESS_KEY_ID` | ✅ | ❌ | ❌ | Access key ID for Amazon Web Services IAM
+`AWS_SECRET_ACCESS_KEY` | ✅ | ❌ | ❌ | Secret access key for Amazon Web Services IAM
 `SANITY_STUDIO_API_PROJECT_ID` | ✅ | ❌ | ✅ | [Sanity Studio](https://sanity.io/manage) project identifier
 `REACT_APP_MAPBOX_LIGHT_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox light mode style URL formatted as `mapbox://styles/user/.../`
 `REACT_APP_MAPBOX_DARK_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox dark mode style URL formatted as `mapbox://styles/user/.../`
