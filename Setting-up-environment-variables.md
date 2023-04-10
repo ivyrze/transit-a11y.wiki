@@ -9,10 +9,9 @@ Variable name | Required by web server | Required by front-end client | Required
 `AWS_ACCESS_KEY_ID` | ✅ | ❌ | ❌ | Access key ID for Amazon Web Services IAM
 `AWS_SECRET_ACCESS_KEY` | ✅ | ❌ | ❌ | Secret access key for Amazon Web Services IAM
 `SANITY_STUDIO_API_PROJECT_ID` | ✅ | ❌ | ✅ | [Sanity Studio](https://sanity.io/manage) project identifier
-`REACT_APP_MAPBOX_LIGHT_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox light mode style URL formatted as `mapbox://styles/user/.../`
-`REACT_APP_MAPBOX_DARK_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox dark mode style URL formatted as `mapbox://styles/user/.../`
-`RECAT_APP_MAPBOX_PUBLIC_ACCESS_TOKEN` | ❌ | ✅ | ❌ | Publicly scoped [Mapbox access token](https://account.mapbox.com/access-tokens/) for style embeds
-`FAST_REFRESH` | ❌ | ✅ | ❌ | On development machines, this must always be set to `false`, due to bugs with React module interoperability
+`VITE_MAPBOX_LIGHT_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox light mode style URL formatted as `mapbox://styles/user/.../`
+`VITE_MAPBOX_DARK_STYLE_URL` | ❌ | ✅ | ❌ | Mapbox dark mode style URL formatted as `mapbox://styles/user/.../`
+`VITE_MAPBOX_PUBLIC_ACCESS_TOKEN` | ❌ | ✅ | ❌ | Publicly scoped [Mapbox access token](https://account.mapbox.com/access-tokens/) for style embeds
 
 # Agency-specific variables
 
