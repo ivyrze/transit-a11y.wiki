@@ -8,7 +8,7 @@ The webpage front-end is rendered with React and while in development mode, is s
 
 # Database seeder
 
-We use a MongoDB database for all of our data storage. This project requires your MongoDB to be a cluster set and have Atlas Search indexing applied to your database.
+We use a PostgreSQL database for all of our data storage. This project requires the PostGIS geospatial extension to be installed and enabled.
 
 The database seeder will ingest GTFS feeds and upload the relevant, converted datasets to MongoDB. It will also apply data transformations; for example, removing "MAX station" from the end of every TriMet station name. For individual, one-off adjustments, read about the CMS below.
 
