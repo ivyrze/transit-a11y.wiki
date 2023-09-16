@@ -1,7 +1,7 @@
 # Available flags
 
 ```
-npm run start --prefix seeder
+npm run start -w seeder
 ```
 
 # Configuration file
