@@ -3,6 +3,7 @@ In order to get up and running, you'll need to set up your environment variables
 Variable name | Required by web server | Required by front-end client | Required by database seeder | Description
 --- | --- | --- | --- | ---
 `POSTGRES_URL` | ✅ | ❌ | ✅ | Connection string for PostgreSQL with PostGIS installed
+`JWT_SECRET` | ✅ | ❌ | ❌ | Random key for JWT signing, generate with `randomBytes(128).toString()`
 `AWS_BUCKET_NAME` | ✅ | ❌ | ❌ | Bucket name for Amazon Web Services S3
 `AWS_ACCESS_KEY_ID` | ✅ | ❌ | ❌ | Access key ID for Amazon Web Services IAM
 `AWS_SECRET_ACCESS_KEY` | ✅ | ❌ | ❌ | Secret access key for Amazon Web Services IAM
